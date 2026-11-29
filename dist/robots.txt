@@ -1,4 +1,27 @@
+# Search indexing and AI answers are allowed. AI training is disallowed.
 User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+# Training crawlers and training opt-out tokens.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+Disallow: /
+
+# Common Crawl publishes a web corpus that can be used for training.
+User-agent: CCBot
+Disallow: /
+
+# Search and user-requested retrieval.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
 Allow: /
 
 Sitemap: https://vonpatglobalpt.net/sitemap.xml
