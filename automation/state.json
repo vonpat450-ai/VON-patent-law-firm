@@ -306,6 +306,14 @@
       "verified_at": "2026-11-28T13:23:23.804689+09:00",
       "last_error": "",
       "queue_path": "queue/2026-11-21-patent-examination-patent-decision-registration-and-term.json"
+    },
+    "2026-11-29": {
+      "status": "published",
+      "attempt_slots": [],
+      "article_path": "articles/daily-2026-11-29-foreign-patent-filing-timing-strategy.md",
+      "verified_at": "2026-11-29T12:22:45.135871+09:00",
+      "last_error": "",
+      "queue_path": "queue/2026-11-22-overseas-protection-foreign-patent-filing-timing-strategy.json"
     }
   }
 }
