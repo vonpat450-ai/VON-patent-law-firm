@@ -334,12 +334,13 @@
     "2026-12-02": {
       "status": "deploying",
       "attempt_slots": [
-        "0 9 * * *"
+        "0 9 * * *",
+        "30 9 * * *"
       ],
       "queue_path": "queue/2026-11-25-pct-national-phase-pct-national-phase-cost-guide.json",
       "article_path": "articles/daily-2026-12-02-pct-national-phase-cost-guide.md",
-      "last_error": "Article is not visible on the public site after verification window",
-      "last_attempt_at": "2026-12-02T00:10:45.869009+09:00"
+      "last_error": "",
+      "last_attempt_at": "2026-12-02T01:19:10.912788+09:00"
     }
   }
 }
