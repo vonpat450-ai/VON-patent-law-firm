@@ -322,6 +322,14 @@
       "verified_at": "2026-11-30T12:49:39.023242+09:00",
       "last_error": "",
       "queue_path": "queue/2026-11-23-pre-disclosure-priority-examination-system-patent-guide.json"
+    },
+    "2026-12-01": {
+      "status": "published",
+      "attempt_slots": [],
+      "article_path": "articles/daily-2026-12-01-pct-international-application-fees-reduction.md",
+      "verified_at": "2026-12-01T20:19:17.583988+09:00",
+      "last_error": "",
+      "queue_path": "queue/2026-11-24-pct-search-pct-international-application-fees-reduction.json"
     }
   }
 }
