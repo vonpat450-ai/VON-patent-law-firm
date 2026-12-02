@@ -53,8 +53,9 @@
     "0 8 * * *",
     "30 8 * * *",
     "0 9 * * *",
-    "30 9 * * *"
+    "30 9 * * *",
+    "0 10 * * *"
   ],
-  "last_error": "Article is not visible on the public site after verification window",
+  "last_error": "",
   "thumbnail_version": 2
 }
