@@ -344,7 +344,7 @@
       "last_attempt_at": "2026-12-02T02:05:15.449974+09:00"
     },
     "2026-12-03": {
-      "status": "deploying",
+      "status": "failed",
       "attempt_slots": [
         "0 8 * * *",
         "30 8 * * *",
@@ -354,7 +354,7 @@
       ],
       "queue_path": "queue/2026-11-26-patent-examination-patent-rejection-notice-first-final.json",
       "article_path": "articles/daily-2026-12-03-patent-rejection-notice-first-final.md",
-      "last_error": "",
+      "last_error": "Article is not visible on the public site after verification window",
       "last_attempt_at": "2026-12-03T07:28:00.841448+09:00"
     }
   }
