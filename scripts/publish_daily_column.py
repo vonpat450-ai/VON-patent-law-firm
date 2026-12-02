@@ -30,9 +30,18 @@ from make_thumbnail import create_thumbnail
 
 KST = ZoneInfo("Asia/Seoul")
 STATE_PATH = AUTOMATION / "state.json"
-SLOTS = ("0 8 * * *", "30 8 * * *", "0 9 * * *", "30 9 * * *", "0 10 * * *")
+SLOTS = ("0 8 * * 0,3", "30 8 * * 0,3", "0 9 * * 0,3", "30 9 * * 0,3", "0 10 * * 0,3")
 QUEUE_TARGET = 7
 DAILY_DRAFT_LIMIT = 3
+
+
+def upcoming_release_days(day: date, count: int = 1) -> list[date]:
+    days = []
+    while len(days) < count:
+        day += timedelta(days=1)
+        if day.weekday() in (2, 6):
+            days.append(day)
+    return days
 
 
 def now_kst() -> datetime:
@@ -204,8 +213,7 @@ def schedule_upcoming(day: date, *, source_check=source_is_current) -> list[Path
     ready = [(path, item) for path, item in queue_items() if item.get("status") == "ready"]
     scheduled: list[Path] = []
     changed = repaired
-    for offset in range(1, QUEUE_TARGET + 1):
-        target = day + timedelta(days=offset)
+    for target in upcoming_release_days(day, QUEUE_TARGET):
         key = target.isoformat()
         if article_for_day(key):
             continue
@@ -407,22 +415,22 @@ def verify(day: date, *, max_wait_seconds: int = 540, interval_seconds: int = 20
 
 def verify_prepublication(day: date, *, max_wait_seconds: int = 540, sleeper=time.sleep,
                           fetcher=fetch_public) -> bool:
-    """Confirm tomorrow's release schedule reached the public Cloudflare deployment."""
-    tomorrow = (day + timedelta(days=1)).isoformat()
-    if not article_for_day(tomorrow):
-        raise RuntimeError(f"No prepublished article is assigned to {tomorrow}")
+    """Confirm the next release schedule reached the public Cloudflare deployment."""
+    next_release = upcoming_release_days(day)[0].isoformat()
+    if not article_for_day(next_release):
+        raise RuntimeError(f"No prepublished article is assigned to {next_release}")
     rounds = max(1, max_wait_seconds // 20)
     for index in range(rounds):
         try:
             status = json.loads(fetcher(f"{BASE_URL}/column-release-status?check={int(time.time())}"))
-            if tomorrow in status.get("ready_dates", []):
-                print(f"Cloudflare has tomorrow's {tomorrow} release ready")
+            if next_release in status.get("ready_dates", []):
+                print(f"Cloudflare has the next {next_release} release ready")
                 return True
         except (OSError, RuntimeError, ValueError, json.JSONDecodeError):
             pass
         if index < rounds - 1:
             sleeper(20)
-    raise RuntimeError(f"Cloudflare did not confirm the {tomorrow} prepublication")
+    raise RuntimeError(f"Cloudflare did not confirm the {next_release} prepublication")
 
 
 def main() -> int:

@@ -223,10 +223,10 @@ class PublicationTests(unittest.TestCase):
         paths = publisher.schedule_upcoming(day, source_check=lambda _: True)
         self.assertEqual(len(paths), 2)
         self.assertEqual([build_column.read_article(path)[0]["published"] for path in paths],
-                         [(day + timedelta(days=offset)).isoformat() for offset in (1, 2)])
+                         ["2026-10-25", "2026-10-28"])
         manifest = json.loads((self.dist / "publication-schedule.json").read_text(encoding="utf-8"))
         self.assertEqual(len(manifest["articles"]), 2)
-        self.assertEqual(manifest["articles"][0]["publish_at"], "2026-10-23T08:00:00+09:00")
+        self.assertEqual(manifest["articles"][0]["publish_at"], "2026-10-25T08:00:00+09:00")
         self.assertEqual(publisher.schedule_upcoming(day, source_check=lambda _: True), [])
 
     def test_prepared_column_thumbnail_is_upgraded_once_after_key_arrives(self) -> None:
@@ -282,7 +282,7 @@ class PublicationTests(unittest.TestCase):
 
         def fetch(url):
             calls.append(url)
-            return json.dumps({"ready_dates": ["2026-10-23"]})
+            return json.dumps({"ready_dates": ["2026-10-25"]})
 
         self.assertTrue(publisher.verify_prepublication(day, max_wait_seconds=20, fetcher=fetch))
         self.assertEqual(len(calls), 1)

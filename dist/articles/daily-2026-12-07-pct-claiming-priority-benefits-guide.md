@@ -1,5 +1,5 @@
 ---
-published: 2026-12-07
+published: 2026-12-16
 category: 해외특허
 layout: guide
 tags: 해외특허 · 특허 실무

@@ -1,5 +1,5 @@
 ---
-published: 2026-12-05
+published: 2026-12-09
 category: 국내특허
 layout: guide
 tags: 국내특허 · 특허 실무
