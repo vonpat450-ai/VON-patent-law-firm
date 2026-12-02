@@ -346,12 +346,13 @@
     "2026-12-03": {
       "status": "deploying",
       "attempt_slots": [
-        "0 8 * * *"
+        "0 8 * * *",
+        "30 8 * * *"
       ],
       "queue_path": "queue/2026-11-26-patent-examination-patent-rejection-notice-first-final.json",
       "article_path": "articles/daily-2026-12-03-patent-rejection-notice-first-final.md",
-      "last_error": "Article is not visible on the public site after verification window",
-      "last_attempt_at": "2026-12-03T02:55:34.611485+09:00"
+      "last_error": "",
+      "last_attempt_at": "2026-12-03T03:21:17.720815+09:00"
     }
   }
 }
