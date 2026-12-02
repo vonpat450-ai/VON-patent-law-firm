@@ -52,6 +52,6 @@
   "attempt_slots": [
     "0 8 * * *"
   ],
-  "last_error": "",
+  "last_error": "Article is not visible on the public site after verification window",
   "thumbnail_version": 2
 }
