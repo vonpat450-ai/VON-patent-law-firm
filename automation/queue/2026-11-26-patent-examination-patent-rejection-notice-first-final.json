@@ -51,8 +51,9 @@
   "target_date": "2026-12-03",
   "attempt_slots": [
     "0 8 * * *",
-    "30 8 * * *"
+    "30 8 * * *",
+    "0 9 * * *"
   ],
-  "last_error": "Article is not visible on the public site after verification window",
+  "last_error": "",
   "thumbnail_version": 2
 }
