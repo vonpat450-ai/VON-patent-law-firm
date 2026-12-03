@@ -254,12 +254,6 @@
       "thumbnail": "assets/daily-2026-12-02-pct-national-phase-cost-guide-thumb.webp"
     },
     {
-      "publish_at": "2026-12-03T08:00:00+09:00",
-      "href": "column-daily-2026-12-03-patent-rejection-notice-first-final.html",
-      "source": "articles/daily-2026-12-03-patent-rejection-notice-first-final.md",
-      "thumbnail": "assets/daily-2026-12-03-patent-rejection-notice-first-final-thumb.webp"
-    },
-    {
       "publish_at": "2026-12-06T08:00:00+09:00",
       "href": "column-daily-2026-12-04-paris-convention-priority-right-guidelines.html",
       "source": "articles/daily-2026-12-04-paris-convention-priority-right-guidelines.md",
@@ -282,6 +276,18 @@
       "href": "column-daily-2026-12-07-pct-claiming-priority-benefits-guide.html",
       "source": "articles/daily-2026-12-07-pct-claiming-priority-benefits-guide.md",
       "thumbnail": "assets/daily-2026-12-07-pct-claiming-priority-benefits-guide-thumb.webp"
+    },
+    {
+      "publish_at": "2026-12-20T08:00:00+09:00",
+      "href": "column-daily-2026-12-20-patent-specification-writing-guide.html",
+      "source": "articles/daily-2026-12-20-patent-specification-writing-guide.md",
+      "thumbnail": "assets/daily-2026-12-20-patent-specification-writing-guide-thumb.webp"
+    },
+    {
+      "publish_at": "2026-12-23T08:00:00+09:00",
+      "href": "column-daily-2026-12-23-preventing-loss-of-novelty-patent.html",
+      "source": "articles/daily-2026-12-23-preventing-loss-of-novelty-patent.md",
+      "thumbnail": "assets/daily-2026-12-23-preventing-loss-of-novelty-patent-thumb.webp"
     }
   ]
 }
