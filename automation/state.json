@@ -356,6 +356,14 @@
       "article_path": "articles/daily-2026-12-03-patent-rejection-notice-first-final.md",
       "last_error": "Article is not visible on the public site after verification window",
       "last_attempt_at": "2026-12-03T07:28:00.841448+09:00"
+    },
+    "2026-12-06": {
+      "status": "published",
+      "attempt_slots": [],
+      "article_path": "articles/daily-2026-12-04-paris-convention-priority-right-guidelines.md",
+      "verified_at": "2026-12-06T12:43:54.266270+09:00",
+      "last_error": "",
+      "queue_path": "queue/2026-11-27-patent-examination-paris-convention-priority-right-guidelines.json"
     }
   }
 }
