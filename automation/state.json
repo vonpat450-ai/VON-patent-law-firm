@@ -364,6 +364,14 @@
       "verified_at": "2026-12-06T12:43:54.266270+09:00",
       "last_error": "",
       "queue_path": "queue/2026-11-27-patent-examination-paris-convention-priority-right-guidelines.json"
+    },
+    "2026-12-09": {
+      "status": "published",
+      "attempt_slots": [],
+      "article_path": "articles/daily-2026-12-05-paris-convention-priority-claim-guide.md",
+      "verified_at": "2026-12-09T16:31:33.609637+09:00",
+      "last_error": "",
+      "queue_path": "queue/2026-11-28-pre-disclosure-paris-convention-priority-claim-guide.json"
     }
   }
 }
