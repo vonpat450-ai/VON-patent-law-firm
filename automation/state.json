@@ -372,6 +372,14 @@
       "verified_at": "2026-12-09T16:31:33.609637+09:00",
       "last_error": "",
       "queue_path": "queue/2026-11-28-pre-disclosure-paris-convention-priority-claim-guide.json"
+    },
+    "2026-12-13": {
+      "status": "published",
+      "attempt_slots": [],
+      "article_path": "articles/daily-2026-12-06-pre-filing-disclosure-patent-timing.md",
+      "verified_at": "2026-12-13T18:55:13.417898+09:00",
+      "last_error": "",
+      "queue_path": "queue/2026-11-29-overseas-protection-pre-filing-disclosure-patent-timing.json"
     }
   }
 }
