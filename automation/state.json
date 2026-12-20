@@ -388,6 +388,14 @@
       "verified_at": "2026-12-16T19:06:30.235597+09:00",
       "last_error": "",
       "queue_path": "queue/2026-11-30-pct-search-pct-claiming-priority-benefits-guide.json"
+    },
+    "2026-12-20": {
+      "status": "published",
+      "attempt_slots": [],
+      "article_path": "articles/daily-2026-12-20-patent-specification-writing-guide.md",
+      "verified_at": "2026-12-20T10:43:26.584307+09:00",
+      "last_error": "",
+      "queue_path": "queue/2026-12-03-patent-description-patent-specification-writing-guide.json"
     }
   }
 }
