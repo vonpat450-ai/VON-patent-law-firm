@@ -396,6 +396,14 @@
       "verified_at": "2026-12-20T10:43:26.584307+09:00",
       "last_error": "",
       "queue_path": "queue/2026-12-03-patent-description-patent-specification-writing-guide.json"
+    },
+    "2026-12-23": {
+      "status": "published",
+      "attempt_slots": [],
+      "article_path": "articles/daily-2026-12-23-preventing-loss-of-novelty-patent.md",
+      "verified_at": "2026-12-23T12:08:57.498283+09:00",
+      "last_error": "",
+      "queue_path": "queue/2026-12-03-overseas-protection-preventing-loss-of-novelty-patent.json"
     }
   }
 }
