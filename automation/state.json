@@ -404,6 +404,14 @@
       "verified_at": "2026-12-23T12:08:57.498283+09:00",
       "last_error": "",
       "queue_path": "queue/2026-12-03-overseas-protection-preventing-loss-of-novelty-patent.json"
+    },
+    "2026-12-27": {
+      "status": "published",
+      "attempt_slots": [],
+      "article_path": "articles/daily-2026-12-27-pct-international-application-electronic-filing-guide.md",
+      "verified_at": "2026-12-27T11:19:17.631272+09:00",
+      "last_error": "",
+      "queue_path": "queue/2026-12-04-pct-search-pct-international-application-electronic-filing-guide.json"
     }
   }
 }
