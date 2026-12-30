@@ -412,6 +412,14 @@
       "verified_at": "2026-12-27T11:19:17.631272+09:00",
       "last_error": "",
       "queue_path": "queue/2026-12-04-pct-search-pct-international-application-electronic-filing-guide.json"
+    },
+    "2026-12-30": {
+      "status": "published",
+      "attempt_slots": [],
+      "article_path": "articles/daily-2026-12-30-patent-divisional-application-guide.md",
+      "verified_at": "2026-12-30T12:16:57.328731+09:00",
+      "last_error": "",
+      "queue_path": "queue/2026-12-06-patent-examination-patent-divisional-application-guide.json"
     }
   }
 }
